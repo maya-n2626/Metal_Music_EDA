@@ -163,7 +163,7 @@ Heavy Metal also exhibited the widest interquartile range of valence values.
 
 ### Valence Distribution Across Metal Subgenres
 
-![Valence Distribution Across Metal Subgenres](figures/valence_by_genre.png)
+![Valence Distribution Across Metal Subgenres](valence_by_genre.png)
 
 ### 3. The Relationship Between Energy and Valence Differs Across Subgenres
 
