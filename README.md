@@ -202,8 +202,8 @@ Additional listener data and user testing would be required to determine whether
 
 ## How to Run
 
-1. Download the Spotify Tracks Dataset from the Kaggle link provided above.
-2. Download the `Metal_Genres_EDA (2).ipynb` notebook from this repository.
+1. Download the [Spotify Tracks Dataset](data/spotify-tracks-dataset.csv) from this repository or from the original Kaggle source linked above.
+2. 2. Download the `Metal_Genres_EDA (2).ipynb` notebook from this repository.
 3. Open [Google Colab](https://colab.research.google.com/).
 4. Upload the notebook to Google Colab.
 5. Run the notebook from the beginning.
